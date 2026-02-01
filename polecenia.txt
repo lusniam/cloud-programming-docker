@@ -1,0 +1,2 @@
+docker buildx create --use --name multiarch-builder
+docker buildx build --platform linux/amd64,linux/arm64 --ssh default --secret id=api_key,src=api_key.txt --cache-to=type=registry,mode=max,ref=lusniam/zad1:cache --cache-from=type=registry,ref=lusniam/zad1:cache -t lusniam/zad1:latest --push .

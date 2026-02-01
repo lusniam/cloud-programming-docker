@@ -1,0 +1,1 @@
+First assignment for Programming in Cloud course: Simple weather app with Dockerfile to build and image
